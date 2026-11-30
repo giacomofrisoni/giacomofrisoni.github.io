@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "scholar": {
   "source": "serpapi",
-  "citations": 733,
-  "citations_recent": 726,
+  "citations": 735,
+  "citations_recent": 728,
   "h_index": 16,
   "i10_index": 21,
   "per_year": {
@@ -13,7 +13,7 @@
    "2023": 109,
    "2024": 135,
    "2025": 185,
-   "2026": 198
+   "2026": 200
   },
   "papers": [
    {
@@ -55,7 +55,7 @@
     "id": "BEZlFiAAAAAJ:WF5omc3nYNoC",
     "title": "Efficient text-image semantic search: A multi-modal vision-language approach for fashion retrieval",
     "year": 2023,
-    "citations": 41,
+    "citations": 42,
     "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5006343822008325251"
    },
    {
@@ -185,6 +185,13 @@
     "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12068395425077034488"
    },
    {
+    "id": "BEZlFiAAAAAJ:aqlVkmm33-oC",
+    "title": "OpenBioNER-v2: A Suite of Lightweight Models for Zero-Shot Medical Named Entity Recognition via Type Descriptions",
+    "year": 2026,
+    "citations": 3,
+    "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10765250761641308052"
+   },
+   {
     "id": "BEZlFiAAAAAJ:M3ejUd6NZC8C",
     "title": "Mixture of Masters: Sparse Chess Language Models with Player Routing",
     "year": 2026,
@@ -211,13 +218,6 @@
     "year": 2026,
     "citations": 2,
     "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17223074000875245906"
-   },
-   {
-    "id": "BEZlFiAAAAAJ:aqlVkmm33-oC",
-    "title": "OpenBioNER-v2: A Suite of Lightweight Models for Zero-Shot Medical Named Entity Recognition via Type Descriptions",
-    "year": 2026,
-    "citations": 2,
-    "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10765250761641308052"
    },
    {
     "id": "BEZlFiAAAAAJ:8k81kl-MbHgC",
