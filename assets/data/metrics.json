@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "scholar": {
   "source": "serpapi",
-  "citations": 735,
-  "citations_recent": 728,
+  "citations": 736,
+  "citations_recent": 729,
   "h_index": 16,
   "i10_index": 21,
   "per_year": {
@@ -13,7 +13,7 @@
    "2023": 109,
    "2024": 135,
    "2025": 185,
-   "2026": 201
+   "2026": 202
   },
   "papers": [
    {
@@ -59,18 +59,18 @@
     "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5006343822008325251"
    },
    {
+    "id": "BEZlFiAAAAAJ:hqOjcs7Dif8C",
+    "title": "LAWSUIT: a LArge expert-Written SUmmarization dataset of ITalian constitutional court verdicts: L. Ragazzi et al.",
+    "year": 2025,
+    "citations": 38,
+    "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7398198891126219709"
+   },
+   {
     "id": "BEZlFiAAAAAJ:u5HHmVD_uO8C",
     "title": "Learning interpretable and statistically significant knowledge from unlabeled corpora of social text messages: A novel methodology of descriptive text mining",
     "year": 2020,
     "citations": 38,
     "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11001269285526714656"
-   },
-   {
-    "id": "BEZlFiAAAAAJ:hqOjcs7Dif8C",
-    "title": "LAWSUIT: a LArge expert-Written SUmmarization dataset of ITalian constitutional court verdicts: L. Ragazzi et al.",
-    "year": 2025,
-    "citations": 37,
-    "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7398198891126219709"
    },
    {
     "id": "BEZlFiAAAAAJ:9yKSN-GCB0IC",
