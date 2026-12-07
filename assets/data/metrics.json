@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "scholar": {
   "source": "serpapi",
-  "citations": 737,
-  "citations_recent": 730,
+  "citations": 738,
+  "citations_recent": 731,
   "h_index": 16,
   "i10_index": 21,
   "per_year": {
@@ -13,7 +13,7 @@
    "2023": 109,
    "2024": 135,
    "2025": 184,
-   "2026": 204
+   "2026": 205
   },
   "papers": [
    {
@@ -150,18 +150,18 @@
     "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13995036961985638499"
    },
    {
+    "id": "BEZlFiAAAAAJ:YOwf2qJgpHMC",
+    "title": "PORTS: Preference-Optimized Retrievers for Tool Selection with Large Language Models",
+    "year": 2025,
+    "citations": 13,
+    "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1705039691917996865"
+   },
+   {
     "id": "BEZlFiAAAAAJ:Y0pCki6q_DkC",
     "title": "Enhancing biomedical scientific reviews summarization with graph-based factual evidence extracted from papers",
     "year": 2022,
     "citations": 13,
     "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12484658653692666162"
-   },
-   {
-    "id": "BEZlFiAAAAAJ:YOwf2qJgpHMC",
-    "title": "PORTS: Preference-Optimized Retrievers for Tool Selection with Large Language Models",
-    "year": 2025,
-    "citations": 12,
-    "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1705039691917996865"
    },
    {
     "id": "BEZlFiAAAAAJ:ufrVoPGSRksC",
