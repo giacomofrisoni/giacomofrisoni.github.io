@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "scholar": {
   "source": "serpapi",
-  "citations": 738,
-  "citations_recent": 731,
+  "citations": 740,
+  "citations_recent": 733,
   "h_index": 16,
   "i10_index": 21,
   "per_year": {
@@ -13,7 +13,7 @@
    "2023": 109,
    "2024": 135,
    "2025": 184,
-   "2026": 205
+   "2026": 207
   },
   "papers": [
    {
@@ -108,18 +108,18 @@
     "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4067062819242962640"
    },
    {
+    "id": "BEZlFiAAAAAJ:KlAtU1dfN6UC",
+    "title": "ZeroNER: Fueling zero-shot named entity recognition via entity type descriptions",
+    "year": 2025,
+    "citations": 19,
+    "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=18149990501186086803"
+   },
+   {
     "id": "BEZlFiAAAAAJ:u-x6o8ySG0sC",
     "title": "Unsupervised descriptive text mining for knowledge graph learning",
     "year": 2020,
     "citations": 19,
     "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5986609856918739586"
-   },
-   {
-    "id": "BEZlFiAAAAAJ:KlAtU1dfN6UC",
-    "title": "ZeroNER: Fueling zero-shot named entity recognition via entity type descriptions",
-    "year": 2025,
-    "citations": 18,
-    "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=18149990501186086803"
    },
    {
     "id": "BEZlFiAAAAAJ:5nxA0vEk-isC",
@@ -178,18 +178,18 @@
     "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1950282884449524942"
    },
    {
+    "id": "BEZlFiAAAAAJ:LkGwnXOMwfcC",
+    "title": "Abstractive summarization through the prism of decoding strategies",
+    "year": 2025,
+    "citations": 5,
+    "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12068395425077034488"
+   },
+   {
     "id": "BEZlFiAAAAAJ:aqlVkmm33-oC",
     "title": "OpenBioNER-v2: A Suite of Lightweight Models for Zero-Shot Medical Named Entity Recognition via Type Descriptions",
     "year": 2026,
     "citations": 4,
     "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10765250761641308052"
-   },
-   {
-    "id": "BEZlFiAAAAAJ:LkGwnXOMwfcC",
-    "title": "Abstractive summarization through the prism of decoding strategies",
-    "year": 2025,
-    "citations": 4,
-    "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12068395425077034488"
    },
    {
     "id": "BEZlFiAAAAAJ:M3ejUd6NZC8C",

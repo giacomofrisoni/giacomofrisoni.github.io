@@ -1,5 +1,21 @@
 [
  {
+  "date": "2026-12-09",
+  "kind": "scholar",
+  "delta": 1,
+  "total": 19,
+  "cited_title": "ZeroNER: Fueling zero-shot named entity recognition via entity type descriptions",
+  "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=18149990501186086803"
+ },
+ {
+  "date": "2026-12-09",
+  "kind": "scholar",
+  "delta": 1,
+  "total": 5,
+  "cited_title": "Abstractive summarization through the prism of decoding strategies",
+  "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12068395425077034488"
+ },
+ {
   "date": "2026-12-07",
   "kind": "scholar",
   "delta": 1,
