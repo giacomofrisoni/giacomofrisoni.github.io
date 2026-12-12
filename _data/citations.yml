@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-12-11'
+  last_updated: '2026-12-12'
 papers:
   BEZlFiAAAAAJ:0EnyYjriUFMC:
     citations: 3
@@ -14,7 +14,7 @@ papers:
     title: 'KEIR@ ECIR 2025: The Second Workshop on Knowledge-Enhanced Information Retrieval'
     year: 2025
   BEZlFiAAAAAJ:4DMP91E08xMC:
-    citations: 7
+    citations: 8
     title: 'Graph-of-mark: Promote spatial reasoning in multimodal language models with graph-based visual prompting'
     year: 2026
   BEZlFiAAAAAJ:4TOpqqG69KYC:
@@ -46,7 +46,7 @@ papers:
     title: Text-to-text extraction and verbalization of biomedical event graphs
     year: 2022
   BEZlFiAAAAAJ:KlAtU1dfN6UC:
-    citations: 19
+    citations: 18
     title: 'ZeroNER: Fueling zero-shot named entity recognition via entity type descriptions'
     year: 2025
   BEZlFiAAAAAJ:L8Ckcad2t8MC:
@@ -102,7 +102,7 @@ papers:
     title: Enhancing biomedical scientific reviews summarization with graph-based factual evidence extracted from papers
     year: 2022
   BEZlFiAAAAAJ:YOwf2qJgpHMC:
-    citations: 13
+    citations: 14
     title: 'PORTS: Preference-Optimized Retrievers for Tool Selection with Large Language Models'
     year: 2025
   BEZlFiAAAAAJ:YsMSGLbcyi4C:

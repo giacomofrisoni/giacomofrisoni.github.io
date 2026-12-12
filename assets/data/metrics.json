@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "scholar": {
   "source": "serpapi",
-  "citations": 740,
-  "citations_recent": 733,
+  "citations": 741,
+  "citations_recent": 734,
   "h_index": 16,
   "i10_index": 21,
   "per_year": {
@@ -13,7 +13,7 @@
    "2023": 109,
    "2024": 135,
    "2025": 184,
-   "2026": 207
+   "2026": 208
   },
   "papers": [
    {
@@ -108,18 +108,18 @@
     "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4067062819242962640"
    },
    {
-    "id": "BEZlFiAAAAAJ:KlAtU1dfN6UC",
-    "title": "ZeroNER: Fueling zero-shot named entity recognition via entity type descriptions",
-    "year": 2025,
-    "citations": 19,
-    "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=18149990501186086803"
-   },
-   {
     "id": "BEZlFiAAAAAJ:u-x6o8ySG0sC",
     "title": "Unsupervised descriptive text mining for knowledge graph learning",
     "year": 2020,
     "citations": 19,
     "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5986609856918739586"
+   },
+   {
+    "id": "BEZlFiAAAAAJ:KlAtU1dfN6UC",
+    "title": "ZeroNER: Fueling zero-shot named entity recognition via entity type descriptions",
+    "year": 2025,
+    "citations": 18,
+    "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=18149990501186086803"
    },
    {
     "id": "BEZlFiAAAAAJ:5nxA0vEk-isC",
@@ -143,18 +143,18 @@
     "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3135446177778346330"
    },
    {
+    "id": "BEZlFiAAAAAJ:YOwf2qJgpHMC",
+    "title": "PORTS: Preference-Optimized Retrievers for Tool Selection with Large Language Models",
+    "year": 2025,
+    "citations": 14,
+    "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1705039691917996865"
+   },
+   {
     "id": "BEZlFiAAAAAJ:d1gkVwhDpl0C",
     "title": "Towards rare disease knowledge graph learning from social posts of patients",
     "year": 2020,
     "citations": 14,
     "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13995036961985638499"
-   },
-   {
-    "id": "BEZlFiAAAAAJ:YOwf2qJgpHMC",
-    "title": "PORTS: Preference-Optimized Retrievers for Tool Selection with Large Language Models",
-    "year": 2025,
-    "citations": 13,
-    "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1705039691917996865"
    },
    {
     "id": "BEZlFiAAAAAJ:Y0pCki6q_DkC",
@@ -164,18 +164,18 @@
     "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12484658653692666162"
    },
    {
+    "id": "BEZlFiAAAAAJ:4DMP91E08xMC",
+    "title": "Graph-of-mark: Promote spatial reasoning in multimodal language models with graph-based visual prompting",
+    "year": 2026,
+    "citations": 8,
+    "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1950282884449524942"
+   },
+   {
     "id": "BEZlFiAAAAAJ:ufrVoPGSRksC",
     "title": "Graph-enhanced biomedical abstractive summarization via factual evidence extraction",
     "year": 2023,
     "citations": 8,
     "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=494963649771594497"
-   },
-   {
-    "id": "BEZlFiAAAAAJ:4DMP91E08xMC",
-    "title": "Graph-of-mark: Promote spatial reasoning in multimodal language models with graph-based visual prompting",
-    "year": 2026,
-    "citations": 7,
-    "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1950282884449524942"
    },
    {
     "id": "BEZlFiAAAAAJ:LkGwnXOMwfcC",
