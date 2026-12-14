@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "scholar": {
   "source": "serpapi",
-  "citations": 741,
-  "citations_recent": 734,
+  "citations": 740,
+  "citations_recent": 733,
   "h_index": 16,
   "i10_index": 21,
   "per_year": {
@@ -13,7 +13,7 @@
    "2023": 109,
    "2024": 135,
    "2025": 184,
-   "2026": 208
+   "2026": 207
   },
   "papers": [
    {
@@ -199,13 +199,6 @@
     "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8484360953428082781"
    },
    {
-    "id": "BEZlFiAAAAAJ:qxL8FJ1GzNcC",
-    "title": "FEAST: Retrieval-Augmented Multi-Hierarchical Food Classification for the FoodEx2 System",
-    "year": 2025,
-    "citations": 3,
-    "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1298723057790297129"
-   },
-   {
     "id": "BEZlFiAAAAAJ:0EnyYjriUFMC",
     "title": "Subgraph retrieval for biomedical open-domain question answering: Unlocking the knowledge graph embedding power",
     "year": 2022,
@@ -218,6 +211,13 @@
     "year": 2026,
     "citations": 2,
     "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17223074000875245906"
+   },
+   {
+    "id": "BEZlFiAAAAAJ:qxL8FJ1GzNcC",
+    "title": "FEAST: Retrieval-Augmented Multi-Hierarchical Food Classification for the FoodEx2 System",
+    "year": 2025,
+    "citations": 2,
+    "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1298723057790297129"
    },
    {
     "id": "BEZlFiAAAAAJ:8k81kl-MbHgC",
