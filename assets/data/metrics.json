@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "scholar": {
   "source": "serpapi",
-  "citations": 740,
-  "citations_recent": 733,
+  "citations": 742,
+  "citations_recent": 735,
   "h_index": 16,
   "i10_index": 21,
   "per_year": {
@@ -12,8 +12,8 @@
    "2022": 63,
    "2023": 109,
    "2024": 135,
-   "2025": 184,
-   "2026": 207
+   "2025": 176,
+   "2026": 216
   },
   "papers": [
    {
@@ -167,7 +167,7 @@
     "id": "BEZlFiAAAAAJ:4DMP91E08xMC",
     "title": "Graph-of-mark: Promote spatial reasoning in multimodal language models with graph-based visual prompting",
     "year": 2026,
-    "citations": 8,
+    "citations": 9,
     "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1950282884449524942"
    },
    {
@@ -180,7 +180,7 @@
    {
     "id": "BEZlFiAAAAAJ:LkGwnXOMwfcC",
     "title": "Abstractive summarization through the prism of decoding strategies",
-    "year": 2025,
+    "year": 2026,
     "citations": 5,
     "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12068395425077034488"
    },
@@ -199,6 +199,13 @@
     "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8484360953428082781"
    },
    {
+    "id": "BEZlFiAAAAAJ:qxL8FJ1GzNcC",
+    "title": "FEAST: Retrieval-Augmented Multi-Hierarchical Food Classification for the FoodEx2 System",
+    "year": 2025,
+    "citations": 3,
+    "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1298723057790297129"
+   },
+   {
     "id": "BEZlFiAAAAAJ:0EnyYjriUFMC",
     "title": "Subgraph retrieval for biomedical open-domain question answering: Unlocking the knowledge graph embedding power",
     "year": 2022,
@@ -211,13 +218,6 @@
     "year": 2026,
     "citations": 2,
     "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17223074000875245906"
-   },
-   {
-    "id": "BEZlFiAAAAAJ:qxL8FJ1GzNcC",
-    "title": "FEAST: Retrieval-Augmented Multi-Hierarchical Food Classification for the FoodEx2 System",
-    "year": 2025,
-    "citations": 2,
-    "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1298723057790297129"
    },
    {
     "id": "BEZlFiAAAAAJ:8k81kl-MbHgC",
