@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "scholar": {
   "source": "serpapi",
-  "citations": 745,
-  "citations_recent": 738,
+  "citations": 746,
+  "citations_recent": 739,
   "h_index": 16,
   "i10_index": 21,
   "per_year": {
@@ -13,7 +13,7 @@
    "2023": 109,
    "2024": 135,
    "2025": 178,
-   "2026": 217
+   "2026": 218
   },
   "papers": [
    {
@@ -192,18 +192,18 @@
     "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10765250761641308052"
    },
    {
+    "id": "BEZlFiAAAAAJ:qxL8FJ1GzNcC",
+    "title": "FEAST: Retrieval-Augmented Multi-Hierarchical Food Classification for the FoodEx2 System",
+    "year": 2025,
+    "citations": 4,
+    "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1298723057790297129"
+   },
+   {
     "id": "BEZlFiAAAAAJ:M3ejUd6NZC8C",
     "title": "Mixture of Masters: Sparse Chess Language Models with Player Routing",
     "year": 2026,
     "citations": 3,
     "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8484360953428082781"
-   },
-   {
-    "id": "BEZlFiAAAAAJ:qxL8FJ1GzNcC",
-    "title": "FEAST: Retrieval-Augmented Multi-Hierarchical Food Classification for the FoodEx2 System",
-    "year": 2025,
-    "citations": 3,
-    "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1298723057790297129"
    },
    {
     "id": "BEZlFiAAAAAJ:0EnyYjriUFMC",
