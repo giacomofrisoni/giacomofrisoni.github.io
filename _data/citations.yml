@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-12-21'
+  last_updated: '2026-12-22'
 papers:
   BEZlFiAAAAAJ:0EnyYjriUFMC:
     citations: 3
@@ -98,7 +98,7 @@ papers:
     title: 'Bioreader: a retrieval-enhanced text-to-text transformer for biomedical literature'
     year: 2022
   BEZlFiAAAAAJ:WF5omc3nYNoC:
-    citations: 43
+    citations: 44
     title: 'Efficient text-image semantic search: A multi-modal vision-language approach for fashion retrieval'
     year: 2023
   BEZlFiAAAAAJ:Y0pCki6q_DkC:
@@ -146,7 +146,7 @@ papers:
     title: Efficient memory-enhanced transformer for long-document summarization in low-resource regimes
     year: 2023
   BEZlFiAAAAAJ:hqOjcs7Dif8C:
-    citations: 39
+    citations: 40
     title: 'LAWSUIT: a LArge expert-Written SUmmarization dataset of ITalian constitutional court verdicts: L. Ragazzi et al.'
     year: 2025
   BEZlFiAAAAAJ:kNdYIx-mwKoC:
