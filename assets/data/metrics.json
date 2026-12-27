@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "scholar": {
   "source": "serpapi",
-  "citations": 747,
-  "citations_recent": 740,
-  "h_index": 16,
+  "citations": 749,
+  "citations_recent": 742,
+  "h_index": 17,
   "i10_index": 21,
   "per_year": {
    "2020": 5,
@@ -13,7 +13,7 @@
    "2023": 109,
    "2024": 135,
    "2025": 177,
-   "2026": 220
+   "2026": 222
   },
   "papers": [
    {
@@ -48,7 +48,7 @@
     "id": "BEZlFiAAAAAJ:Tyk-4Ss8FVUC",
     "title": "Comprehensive analysis of knowledge graph embedding techniques benchmarked on link prediction",
     "year": 2022,
-    "citations": 48,
+    "citations": 49,
     "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6155474505421005138"
    },
    {
@@ -132,7 +132,7 @@
     "id": "BEZlFiAAAAAJ:kNdYIx-mwKoC",
     "title": "Openbioner: Lightweight open-domain biomedical named entity recognition through entity type description",
     "year": 2025,
-    "citations": 16,
+    "citations": 17,
     "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1101495158261215229"
    },
    {

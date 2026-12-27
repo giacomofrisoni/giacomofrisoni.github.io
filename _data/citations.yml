@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-12-26'
+  last_updated: '2026-12-27'
 papers:
   BEZlFiAAAAAJ:0EnyYjriUFMC:
     citations: 3
@@ -78,7 +78,7 @@ papers:
     title: Refining Triplet Sampling for Improved Self-Supervised Representation Learning.
     year: 2024
   BEZlFiAAAAAJ:Tyk-4Ss8FVUC:
-    citations: 48
+    citations: 49
     title: Comprehensive analysis of knowledge graph embedding techniques benchmarked on link prediction
     year: 2022
   BEZlFiAAAAAJ:ULOm3_A8WrAC:
@@ -150,7 +150,7 @@ papers:
     title: 'LAWSUIT: a LArge expert-Written SUmmarization dataset of ITalian constitutional court verdicts: L. Ragazzi et al.'
     year: 2025
   BEZlFiAAAAAJ:kNdYIx-mwKoC:
-    citations: 16
+    citations: 17
     title: 'Openbioner: Lightweight open-domain biomedical named entity recognition through entity type description'
     year: 2025
   BEZlFiAAAAAJ:mVmsd5A6BfQC:

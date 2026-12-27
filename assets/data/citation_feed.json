@@ -1,5 +1,21 @@
 [
  {
+  "date": "2026-12-27",
+  "kind": "scholar",
+  "delta": 1,
+  "total": 49,
+  "cited_title": "Comprehensive analysis of knowledge graph embedding techniques benchmarked on link prediction",
+  "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6155474505421005138"
+ },
+ {
+  "date": "2026-12-27",
+  "kind": "scholar",
+  "delta": 1,
+  "total": 17,
+  "cited_title": "Openbioner: Lightweight open-domain biomedical named entity recognition through entity type description",
+  "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1101495158261215229"
+ },
+ {
   "date": "2026-12-22",
   "kind": "scholar",
   "delta": 1,
