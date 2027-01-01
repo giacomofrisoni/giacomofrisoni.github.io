@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "scholar": {
   "source": "serpapi",
   "citations": 749,
-  "citations_recent": 742,
+  "citations_recent": null,
   "h_index": 17,
   "i10_index": 21,
   "per_year": {
