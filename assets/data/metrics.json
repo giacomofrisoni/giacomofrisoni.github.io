@@ -1,8 +1,8 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "scholar": {
   "source": "serpapi",
-  "citations": 749,
+  "citations": 750,
   "citations_recent": null,
   "h_index": 17,
   "i10_index": 21,
@@ -13,7 +13,7 @@
    "2023": 109,
    "2024": 135,
    "2025": 177,
-   "2026": 221
+   "2026": 222
   },
   "papers": [
    {
@@ -108,18 +108,18 @@
     "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4067062819242962640"
    },
    {
+    "id": "BEZlFiAAAAAJ:KlAtU1dfN6UC",
+    "title": "ZeroNER: Fueling zero-shot named entity recognition via entity type descriptions",
+    "year": 2025,
+    "citations": 19,
+    "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=18149990501186086803"
+   },
+   {
     "id": "BEZlFiAAAAAJ:u-x6o8ySG0sC",
     "title": "Unsupervised descriptive text mining for knowledge graph learning",
     "year": 2020,
     "citations": 19,
     "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5986609856918739586"
-   },
-   {
-    "id": "BEZlFiAAAAAJ:KlAtU1dfN6UC",
-    "title": "ZeroNER: Fueling zero-shot named entity recognition via entity type descriptions",
-    "year": 2025,
-    "citations": 18,
-    "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=18149990501186086803"
    },
    {
     "id": "BEZlFiAAAAAJ:5nxA0vEk-isC",
